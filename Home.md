@@ -13,8 +13,8 @@ Data| Problem | CY | Tim
 -- | [a034. 二進位制轉換](https://zerojudge.tw/ShowProblem?problemid=a034)||
 -- | [a038. 數字翻轉](https://zerojudge.tw/ShowProblem?problemid=a038)|[V](https://github.com/B81621123/Coding-practice/blob/master/a038/a038.c)|
 -- | [a040. 阿姆斯壯數](https://zerojudge.tw/ShowProblem?problemid=a040)||
-17/03/01| [a042. 平面圓形切割](https://zerojudge.tw/ShowProblem?problemid=a042)||
-17/03/02| [a044. 空間切割](https://zerojudge.tw/ShowProblem?problemid=a044)||
+17/03/01| [a042. 平面圓形切割](https://zerojudge.tw/ShowProblem?problemid=a042)|[V](https://github.com/B81621123/Coding-practice/blob/master/a042/a042.c)|
+17/03/02| [a044. 空間切割](https://zerojudge.tw/ShowProblem?problemid=a044)|[V](https://github.com/B81621123/Coding-practice/blob/master/a044/a044.c)|
 17/03/06| [a053. Sagit's 計分程式](https://zerojudge.tw/ShowProblem?problemid=a053)||
 17/03/07| [a054. 電話客服中心](https://zerojudge.tw/ShowProblem?problemid=a054)||
 17/03/08| [a058. MOD3](https://zerojudge.tw/ShowProblem?problemid=a058)||
