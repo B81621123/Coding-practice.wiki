@@ -12,7 +12,7 @@ Data| Problem | CY | Tim
 -- | [a024. 最大公因數(GCD)](https://zerojudge.tw/ShowProblem?problemid=a024)||
 -- | [a034. 二進位制轉換](https://zerojudge.tw/ShowProblem?problemid=a034)||
 -- | [a038. 數字翻轉](https://zerojudge.tw/ShowProblem?problemid=a038)|[V](https://github.com/B81621123/Coding-practice/blob/master/a038/a038.c)|
--- | [a040. 阿姆斯壯數](https://zerojudge.tw/ShowProblem?problemid=a040)||
+-- | [a040. 阿姆斯壯數](https://zerojudge.tw/ShowProblem?problemid=a040)|[V](https://github.com/B81621123/Coding-practice/blob/master/a040/a040.c)|
 17/03/01| [a042. 平面圓形切割](https://zerojudge.tw/ShowProblem?problemid=a042)|[V](https://github.com/B81621123/Coding-practice/blob/master/a042/a042.c)|
 17/03/02| [a044. 空間切割](https://zerojudge.tw/ShowProblem?problemid=a044)|[V](https://github.com/B81621123/Coding-practice/blob/master/a044/a044.c)|
 17/03/06| [a053. Sagit's 計分程式](https://zerojudge.tw/ShowProblem?problemid=a053)||
