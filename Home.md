@@ -17,5 +17,5 @@ Data| Problem | CY | Tim
 17/03/02| [a044. 空間切割](https://zerojudge.tw/ShowProblem?problemid=a044)|[V](https://github.com/B81621123/Coding-practice/blob/master/a044/a044.c)|
 17/03/06| [a053. Sagit's 計分程式](https://zerojudge.tw/ShowProblem?problemid=a053)|[V](https://github.com/B81621123/Coding-practice/blob/master/a053/a053.c)|
 17/03/07| [a054. 電話客服中心](https://zerojudge.tw/ShowProblem?problemid=a054)||
-17/03/08| [a058. MOD3](https://zerojudge.tw/ShowProblem?problemid=a058)||
+17/03/08| [a058. MOD3](https://zerojudge.tw/ShowProblem?problemid=a058)|[V](https://github.com/B81621123/Coding-practice/blob/master/a058/a058.c)|
 17/03/09| [a059. 完全平方和](https://zerojudge.tw/ShowProblem?problemid=a059)||
