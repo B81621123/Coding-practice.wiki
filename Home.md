@@ -19,25 +19,25 @@ Data| Problem | CY | Tim
 17/03/07| [a054. 電話客服中心](https://zerojudge.tw/ShowProblem?problemid=a054)||
 17/03/08| [a058. MOD3](https://zerojudge.tw/ShowProblem?problemid=a058)|[V](https://github.com/B81621123/Coding-practice/blob/master/a058/a058.c)|
 17/03/09| [a059. 完全平方和](https://zerojudge.tw/ShowProblem?problemid=a059)|[V](https://github.com/B81621123/Coding-practice/blob/master/a059/a059.c)|
-17/03/13|[p](u)||
-17/03/14|[p](u)||
-17/03/15|[p](u)||
-17/03/16|[p](u)||
-17/03/20|[p](u)||
-17/03/21|[p](u)||
-17/03/22|[p](u)||
-17/03/23|[p](u)||
-17/03/27|[p](u)||
-17/03/28|[p](u)||
-17/03/29|[p](u)||
-17/03/30|[p](u)||
-17/04/03|[p](u)||
-17/04/04|[p](u)||
-17/04/05|[p](u)||
-17/04/06|[p](u)||
-17/04/10|[p](u)||
-17/04/11|[p](u)||
-17/04/12|[p](u)||
-17/04/13|[p](u)||
-17/04/17|[p](u)||
-17/04/18|[p](u)||
+17/03/13| [a065. 提款卡密碼](https://zerojudge.tw/ShowProblem?problemid=a065)||
+17/03/14| [a095. 麥哲倫的陰謀](https://zerojudge.tw/ShowProblem?problemid=a095)||
+17/03/15| [a104. 排序](https://zerojudge.tw/ShowProblem?problemid=a104)||
+17/03/16| [a121. 質數又來囉](https://zerojudge.tw/ShowProblem?problemid=a121)||
+17/03/20| [a147. Print it all](https://zerojudge.tw/ShowProblem?problemid=a147)||
+17/03/21| [a148. You Cannot Pass?!](https://zerojudge.tw/ShowProblem?problemid=a148)||
+17/03/22| [a149. 乘乘樂](https://zerojudge.tw/ShowProblem?problemid=a149)||
+17/03/23| [a215. 明明愛數數](https://zerojudge.tw/ShowProblem?problemid=a215)||
+17/03/27| [a216. 數數愛明明](https://zerojudge.tw/ShowProblem?problemid=a216)||
+17/03/28| [a224. 明明愛明明](https://zerojudge.tw/ShowProblem?problemid=a224)||
+17/03/29| [a225. 明明愛排列](https://zerojudge.tw/ShowProblem?problemid=a225)||
+17/03/30| [a229. 括號匹配問題](https://zerojudge.tw/ShowProblem?problemid=a229)||
+17/04/03| [a244. 新手訓練 ~ for + if](https://zerojudge.tw/ShowProblem?problemid=a244)||
+17/04/04| [a248. 新手訓練 ~ 陣列應用](https://zerojudge.tw/ShowProblem?problemid=a248)||
+17/04/05| [a263. 日期差幾天](https://zerojudge.tw/ShowProblem?problemid=a263)||
+17/04/06| [a271. 彩色蘿蔔](https://zerojudge.tw/ShowProblem?problemid=a271)||
+17/04/10| [a291. nAnB problem](https://zerojudge.tw/ShowProblem?problemid=a291)||
+17/04/11| [a410. 解方程](https://zerojudge.tw/ShowProblem?problemid=a410)||
+17/04/12| [a414. 位元運算之進位篇](https://zerojudge.tw/ShowProblem?problemid=a414)||
+17/04/13| [a417. 螺旋矩陣](https://zerojudge.tw/ShowProblem?problemid=a417)||
+17/04/17| [a524. 手機之謎](https://zerojudge.tw/ShowProblem?problemid=a524)||
+17/04/18| [a528. 大數排序](https://zerojudge.tw/ShowProblem?problemid=a528)||
