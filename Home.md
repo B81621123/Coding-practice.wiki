@@ -9,7 +9,7 @@ Data| Problem | CY | Tim
 -- | [a020. 身分證檢驗](https://zerojudge.tw/ShowProblem?problemid=a020)|[V](https://github.com/B81621123/Coding-practice/blob/master/a020/a020.c)|
 -- | [a021. 大數運算](https://zerojudge.tw/ShowProblem?problemid=a021)|[V](https://github.com/B81621123/Coding-practice/blob/master/a021/a021.c)|
 -- | [a022. 迴文](https://zerojudge.tw/ShowProblem?problemid=a022)|[V](https://github.com/B81621123/Coding-practice/blob/master/a022/a022.c)|
--- | [a024. 最大公因數(GCD)](https://zerojudge.tw/ShowProblem?problemid=a024)||
+-- | [a024. 最大公因數(GCD)](https://zerojudge.tw/ShowProblem?problemid=a024)|[V](https://github.com/B81621123/Coding-practice/blob/master/a024/a024.c)|
 -- | [a034. 二進位制轉換](https://zerojudge.tw/ShowProblem?problemid=a034)||
 -- | [a038. 數字翻轉](https://zerojudge.tw/ShowProblem?problemid=a038)|[V](https://github.com/B81621123/Coding-practice/blob/master/a038/a038.c)|
 -- | [a040. 阿姆斯壯數](https://zerojudge.tw/ShowProblem?problemid=a040)|[V](https://github.com/B81621123/Coding-practice/blob/master/a040/a040.c)|
