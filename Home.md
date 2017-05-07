@@ -32,7 +32,7 @@ Data| Problem | CY | Tim
 17/03/29| [a225. 明明愛排列](https://zerojudge.tw/ShowProblem?problemid=a225)||
 17/03/30| [a229. 括號匹配問題](https://zerojudge.tw/ShowProblem?problemid=a229)||
 17/04/03| [a244. 新手訓練 ~ for + if](https://zerojudge.tw/ShowProblem?problemid=a244)|[V](https://github.com/B81621123/Coding-practice/blob/master/a244/a244.c)|
-17/04/04| [a248. 新手訓練 ~ 陣列應用](https://zerojudge.tw/ShowProblem?problemid=a248)||
+17/04/04| [a248. 新手訓練 ~ 陣列應用](https://zerojudge.tw/ShowProblem?problemid=a248)|[V](https://github.com/B81621123/Coding-practice/blob/master/a248/a248.c)|
 17/04/05| [a263. 日期差幾天](https://zerojudge.tw/ShowProblem?problemid=a263)||
 17/04/06| [a271. 彩色蘿蔔](https://zerojudge.tw/ShowProblem?problemid=a271)||
 17/04/10| [a291. nAnB problem](https://zerojudge.tw/ShowProblem?problemid=a291)||
