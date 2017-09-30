@@ -27,8 +27,8 @@ Data| Problem | CY | Tim
 17/03/21| [a148. You Cannot Pass?!](https://zerojudge.tw/ShowProblem?problemid=a148)|[V](https://github.com/B81621123/Coding-practice/blob/master/a148/a148.c)|
 17/03/22| [a149. 乘乘樂](https://zerojudge.tw/ShowProblem?problemid=a149)||
 17/03/23| [a215. 明明愛數數](https://zerojudge.tw/ShowProblem?problemid=a215)|[V](https://github.com/B81621123/Coding-practice/blob/master/a215/a215.c)|
-17/03/27| [a216. 數數愛明明](https://zerojudge.tw/ShowProblem?problemid=a216)||
-17/03/28| [a224. 明明愛明明](https://zerojudge.tw/ShowProblem?problemid=a224)||
+17/03/27| [a216. 數數愛明明](https://zerojudge.tw/ShowProblem?problemid=a216)|[V](https://github.com/B81621123/Coding-practice/blob/master/a216/a216.c)|
+17/03/28| [a224. 明明愛明明](https://zerojudge.tw/ShowProblem?problemid=a224)|[V](https://github.com/B81621123/Coding-practice/blob/master/a224/a224.c)|
 17/03/29| [a225. 明明愛排列](https://zerojudge.tw/ShowProblem?problemid=a225)||
 17/03/30| [a229. 括號匹配問題](https://zerojudge.tw/ShowProblem?problemid=a229)||
 17/04/03| [a244. 新手訓練 ~ for + if](https://zerojudge.tw/ShowProblem?problemid=a244)|[V](https://github.com/B81621123/Coding-practice/blob/master/a244/a244.c)|
